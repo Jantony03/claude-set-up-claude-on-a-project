@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Rapture — In the Twinkling of an Eye</title>
+<style>
+  @font-face { font-family: "Cinzel"; font-weight: 500; src: url("assets/fonts/cinzel-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Cinzel"; font-weight: 600; src: url("assets/fonts/cinzel-latin-600-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: italic; src: url("assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: normal; src: url("assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  canvas#frame { display: block; }
+  #hud { position: fixed; left: 8px; top: 8px; font: 12px monospace; color: #fff8; }
+</style>
+</head>
+<body>
+<canvas id="frame"></canvas>
+<div id="hud"></div>
+<!-- build/data.js defines window.TIMELINE and window.NARRATION (written by scripts/render.js).
+     When rendering, the same data is injected before the page loads. -->
+<script src="build/data.js" onerror="void 0"></script>
+<script src="composition.js"></script>
+</body>
+</html>

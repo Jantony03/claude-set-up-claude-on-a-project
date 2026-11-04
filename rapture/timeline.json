@@ -1,0 +1,107 @@
+{
+  "title": "The Rapture — In the Twinkling of an Eye",
+  "fps": 24,
+  "duration": 120,
+  "width": 3840,
+  "height": 2160,
+  "scenes": [
+    { "id": 1, "start": 0,   "end": 15,  "name": "The world continues",
+      "inherits": null,
+      "handoff": "The lone bright star above the city intensifies; the clouds begin to turn around it and the camera tilts up to follow it." },
+    { "id": 2, "start": 15,  "end": 30,  "name": "Heaven opens",
+      "inherits": "The star becomes the core of the cloud vortex that tears open into the light of heaven.",
+      "handoff": "The light collapses into one point at the centre of the opening and is released as a ring-shaped shockwave." },
+    { "id": 3, "start": 30,  "end": 45,  "name": "The trump of God",
+      "inherits": "The shockwave ring becomes the first of three trumpet sound-rings spreading across the sky.",
+      "handoff": "The third ring sweeps down across the land and runs along the hillside churchyard, leaving a line of light on the ground." },
+    { "id": 4, "start": 45,  "end": 60,  "name": "The dead in Christ shall rise first",
+      "inherits": "The ring's line of light lights each grave as it passes, and light rises out of them.",
+      "handoff": "The risen figures climb towards the cloud deck; the camera cranes up with them while the living lift from the city below." },
+    { "id": 5, "start": 60,  "end": 75,  "name": "Caught up together in the clouds",
+      "inherits": "The same rising figures, now joined by the living (including the believer from scene 1), climb through the cloud layers.",
+      "handoff": "The last cloud layer rushes past the lens as a bright wall, and the camera breaks through above the clouds." },
+    { "id": 6, "start": 75,  "end": 90,  "name": "To meet the Lord in the air",
+      "inherits": "The cloud wall falls away beneath into a sea of cloud; the figures spiral towards the light first seen in scene 2.",
+      "handoff": "The light at the centre narrows into the four-point star glint from scene 1 and floods the frame." },
+    { "id": 7, "start": 90,  "end": 105, "name": "In the twinkling of an eye",
+      "inherits": "The star glint carries over as a glint at the believer's eye; time freezes.",
+      "handoff": "The believer's transformed body of light streams out in particles that form the horizon of the eternal dawn." },
+    { "id": 8, "start": 105, "end": 120, "name": "Forever with the Lord",
+      "inherits": "The particle horizon becomes the dawn line over a sea of cloud, and the glorified believer stands before it.",
+      "handoff": null }
+  ],
+  "narration": [
+    { "id": "n1", "start": 2.6, "ref": "1 CORINTHIANS 15:51", "scene": 1,
+      "phrases": [
+        { "text": "Behold, I shew you a mystery;", "tts": "Behold, I show you a mystery;" },
+        { "text": "We shall not all sleep,", "tts": "We shall not all sleep," },
+        { "text": "but we shall all be changed,", "tts": "but we shall all be changed." }
+      ] },
+    { "id": "n2", "start": 18.2, "ref": "1 THESSALONIANS 4:16", "scene": 2,
+      "phrases": [
+        { "text": "For the Lord himself shall descend from heaven", "tts": "For the Lord himself shall descend from heaven" },
+        { "text": "with a shout,", "tts": "with a shout," }
+      ] },
+    { "id": "n3", "start": 33.4, "ref": "1 THESSALONIANS 4:16", "scene": 3,
+      "phrases": [
+        { "text": "with the voice of the archangel,", "tts": "with the voice of the archangel," },
+        { "text": "and with the trump of God:", "tts": "and with the trump of God." }
+      ] },
+    { "id": "n4", "start": 47.2, "ref": "1 THESSALONIANS 4:16", "scene": 4,
+      "phrases": [
+        { "text": "and the dead in Christ shall rise first:", "tts": "and the dead in Christ shall rise first." }
+      ] },
+    { "id": "n4b", "start": 52.6, "ref": "1 CORINTHIANS 15:52", "scene": 4,
+      "phrases": [
+        { "text": "and the dead shall be raised incorruptible,", "tts": "and the dead shall be raised incorruptible," }
+      ] },
+    { "id": "n5", "start": 61.2, "ref": "1 THESSALONIANS 4:17", "scene": 5,
+      "phrases": [
+        { "text": "Then we which are alive and remain", "tts": "Then we which are alive and remain" },
+        { "text": "shall be caught up together with them", "tts": "shall be caught up together with them" },
+        { "text": "in the clouds,", "tts": "in the clouds," }
+      ] },
+    { "id": "n6", "start": 78.0, "ref": "1 THESSALONIANS 4:17", "scene": 6,
+      "phrases": [
+        { "text": "to meet the Lord in the air:", "tts": "to meet the Lord in the air." }
+      ] },
+    { "id": "n7", "start": 91.6, "ref": "1 CORINTHIANS 15:52", "scene": 7,
+      "phrases": [
+        { "text": "In a moment,", "tts": "In a moment," },
+        { "text": "in the twinkling of an eye,", "tts": "in the twinkling of an eye," },
+        { "text": "at the last trump:", "tts": "at the last trump." }
+      ] },
+    { "id": "n7b", "start": 99.4, "ref": "1 CORINTHIANS 15:52", "scene": 7,
+      "phrases": [
+        { "text": "and we shall be changed.", "tts": "and we shall be changed." }
+      ] },
+    { "id": "n8", "start": 109.6, "ref": "1 THESSALONIANS 4:17", "scene": 8, "final": true,
+      "phrases": [
+        { "text": "AND SO SHALL WE EVER BE WITH THE LORD.", "tts": "And so shall we ever be with the Lord." }
+      ] }
+  ],
+  "events": {
+    "starPulse": 9.0,
+    "vortexStart": 12.0,
+    "heavenRumble": 15.0,
+    "heavenTear": 17.0,
+    "lordAppears": 21.5,
+    "shout": 24.6,
+    "collapse": 28.2,
+    "trumpet1": 30.0,
+    "trumpet2": 39.2,
+    "trumpet3": 42.0,
+    "groundSweep": 43.4,
+    "riseStart": 45.6,
+    "livingRise": 56.5,
+    "cloudBreak": 72.8,
+    "spiral": 76.0,
+    "glintFlood": 87.6,
+    "timeFreeze": 90.0,
+    "change": 96.4,
+    "glorified": 100.2,
+    "particlesStream": 102.0,
+    "dawn": 105.0,
+    "finalTitle": 109.6
+  }
+}
