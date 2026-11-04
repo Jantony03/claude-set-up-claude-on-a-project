@@ -351,7 +351,7 @@ def main():
     place(sfx, shimmer(4.5, 1760, 100, 50), E["change"], 1.1)
     for i, m in enumerate(note_names("D5 F#5 A5 D6 F#6 A6 D7")):
         place(sfx, stereo(bell(midi(m), 3, 110 + i), 0.4, -0.6 + i * 0.2), E["change"] + i * 0.2, 0.04)
-    place(sfx, stereo(boom(6, 60, 30, 120)), E["glorified"], 0.35)
+    place(sfx, stereo(boom(6, 60, 30, 120)), E["glorified"], 0.2)
     # particles stream into the dawn
     place(sfx, stereo(noise_riser(3.5, 800, 10000, 130, rev=True), 1.0), E["particlesStream"], 0.12)
     place(sfx, shimmer(3.6, 2637, 131, 34), E["particlesStream"], 0.9)
