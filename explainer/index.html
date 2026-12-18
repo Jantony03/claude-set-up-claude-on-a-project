@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VP Sara Duterte's impeachment verdict, explained</title>
+<meta name="claude:search" content="A neutral explainer of the reported Senate impeachment verdict on Philippine Vice President Sara Duterte. It walks through the charge, the vote and the threshold dispute, sets out both the prosecution's case and her defense, and explains what an impeachment conviction does and does not mean. Laid out like a newspaper explainer with a vote tally, a timeline and a both-sides comparison.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1624);--ink:light-dark(#141414,#eceff5);--mute:light-dark(#5a5f6a,#a5adbd);
+--blue:light-dark(#0038a8,#6f9bff);--red:light-dark(#ce1126,#ff6b78);--gold:light-dark(#b88a00,#fcd116);
+--panel:light-dark(#eef2fb,#18223a);--rule:light-dark(#d5dbe8,#2a3550)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5.4vw,52px)}
+h2{font-size:clamp(25px,3.4vw,34px);margin-top:.2em}
+h3{font-size:20px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.flag{height:8px;background:linear-gradient(90deg,var(--blue) 0 50%,var(--red) 50%)}
+header{background:var(--blue);color:#fff;padding:36px 0 40px}
+header .tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 10px;margin-bottom:16px}
+header p{font-size:18px;color:#e6ecff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+.note{background:var(--gold);color:#1a1400;padding:14px 20px;font-size:15px}
+.note .wrap{display:flex;gap:10px}
+nav.scroll{display:flex;gap:18px;padding:12px 20px;border-bottom:1px solid var(--rule);white-space:nowrap;max-width:1240px;margin:0 auto;font-size:15px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none;text-decoration:none;font-weight:600}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+html{scroll-padding-top:72px}
+section{padding:44px 0;border-bottom:1px solid var(--rule)}
+section:nth-of-type(even){background:var(--panel)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+/* vote graphic */
+.vote{background:#fff;color:#141414;padding:22px;border-radius:4px}
+:root[data-theme=dark] .vote{background:#0b1220;color:#eceff5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .vote{background:#0b1220;color:#eceff5}}
+.seats{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:14px 0}
+.seat{aspect-ratio:1;border-radius:50%;background:#c9ced8;position:relative}
+.seat.g{background:var(--red)}.seat.n{background:var(--blue)}.seat.a{background:var(--gold)}.seat.x{background:transparent;border:2px dashed #9aa1ad}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.bar{position:relative;height:30px;background:#e3e7ef;margin:16px 0 6px;border-radius:3px}
+:root[data-theme=dark] .bar{background:#222c44}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:3px 0 0 3px}
+.bar b{position:absolute;top:-6px;bottom:-6px;width:3px;background:currentColor}
+.small{font-size:14px;color:var(--mute)}
+.vote .small{color:inherit;opacity:.75}
+/* timeline */
+ol.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--blue)}
+ol.tl li{position:relative;padding:0 0 22px 24px}
+ol.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+ol.tl li.key::before{background:var(--red);border-color:var(--red)}
+ol.tl strong{display:block;font-size:14px;color:var(--blue)}
+/* both sides */
+.side{border-top:6px solid var(--c);background:var(--bg);padding:20px 22px}
+.side ul{margin:0;padding-left:20px}.side li{margin-bottom:10px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin:20px 0}
+.fig{border-left:4px solid var(--red);padding:4px 14px}
+.fig big{display:block;font-family:"Source Serif 4",serif;font-size:34px;font-weight:700;line-height:1.1}
+table{border-collapse:collapse;width:100%;background:var(--bg)}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.yes{color:var(--red);font-weight:600}.no{color:var(--blue);font-weight:600}
+dl.q dt{font-family:"Source Serif 4",serif;font-size:20px;font-weight:600;margin-top:18px}
+dl.q dd{margin:6px 0 0;max-width:72ch}
+footer{padding:30px 0 50px;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="flag"></div>
+<header>
+ <div class="wrap hero">
+  <div>
+   <span class="tag">Explainer · not a verdict on anyone</span>
+   <h1>The Senate reportedly voted to remove VP Sara Duterte. Here is what that means, and what it doesn't.</h1>
+   <p>A plain guide to the charge, the vote, the arguments on both sides and the questions still open, so you can make up your own mind.</p>
+  </div>
+  <figure class="vote" style="margin:0" aria-label="Reported vote tally">
+   <h3 style="margin:0">Reported vote, December 17</h3>
+   <div class="seats" id="seats"></div>
+   <div class="legend">
+    <span style="--c:var(--red)">Guilty · 15</span>
+    <span style="--c:var(--blue)">Not guilty · 4</span>
+    <span style="--c:var(--gold)">Abstained · 1</span>
+    <span style="--c:#9aa1ad">Could not vote · 4</span>
+   </div>
+   <div class="bar" aria-hidden="true"><i style="width:75%"></i><b style="left:70%"></b></div>
+   <div class="small">15 of 20 participating senators. The line marks the 14 votes the court set as the bar; under the usual reading (2/3 of all 24) it would have been 16.</div>
+  </figure>
+ </div>
+</header>
+<div class="note"><div class="wrap"><strong>Check first.</strong><span>The figures here come from a social media post shared on December 18, 2026. Earlier stages (the May impeachment, the dropped charges, the lowered threshold) appear in news reports, but the final vote itself could not be confirmed when this page was made. Verify with Inquirer, GMA, Rappler or the Senate before sharing.</span></div></div>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#charge">The charge</a><a href="#vote">The vote</a><a href="#sides">Both sides</a><a href="#timeline">Timeline</a><a href="#means">What it means</a><a href="#open">Open questions</a>
+</nav>
+
+<section id="charge"><div class="wrap">
+ <h2>One charge remained: unexplained wealth</h2>
+ <p>The House impeached the Vice President in May on four articles. In October, prosecutors withdrew three of them to speed up the trial, leaving only Article II: that she and her husband, Manases Carpio, held wealth that did not match what she declared in her Statements of Assets, Liabilities and Net Worth (SALNs) for 2022 to 2025.</p>
+ <div class="figs">
+  <div class="fig"><big>₱817.87M</big>Alleged unexplained wealth (about US$12.7M)</div>
+  <div class="fig"><big>₱568M</big>Inflows linked to Cale88 Foods Corp., cited by Sen. Villanueva</div>
+  <div class="fig"><big>4 → 1</big>Articles of impeachment, after three were dropped</div>
+ </div>
+ <p class="small">The three dropped articles (confidential funds, alleged bribery of DepEd officials, and alleged threats against the President) were never tried. Dropping a charge is not a finding of guilt or innocence on it.</p>
+</div></section>
+
+<section id="vote"><div class="wrap cols">
+ <div>
+  <h2>How the vote reportedly went</h2>
+  <p>Senators sit as judges in an impeachment trial. The Constitution requires two-thirds of "all the Members of the Senate" to convict, usually read as 16 of 24.</p>
+  <p>Four senators, mostly her allies, could not take part because they were under arrest or in hiding. The court ruled that two-thirds should count only those able to participate: 14 of 20. Her camp asked the Supreme Court to stop this; the post says the petition was dismissed.</p>
+ </div>
+ <div>
+  <h3>Why the threshold matters</h3>
+  <table>
+   <thead><tr><th>Reading of the rule</th><th>Votes needed</th><th>15 guilty votes enough?</th></tr></thead>
+   <tbody>
+    <tr><td>Two-thirds of those able to vote (20)</td><td>14</td><td class="yes">Yes</td></tr>
+    <tr><td>Two-thirds of all senators (24)</td><td>16</td><td class="no">No, one short</td></tr>
+   </tbody>
+  </table>
+  <p class="small" style="margin-top:12px">This is why supporters call the result unfair and critics call it settled law: it hinges on one reading of one constitutional phrase.</p>
+ </div>
+</div></section>
+
+<section id="sides"><div class="wrap">
+ <h2>Both sides, in their own terms</h2>
+ <div class="cols">
+  <div class="side" style="--c:var(--red)">
+   <h3>What the prosecution argued</h3>
+   <ul>
+    <li>Bank records, insurance policies and investments did not match her SALNs from 2022 to 2025.</li>
+    <li>₱568 million in inflows tied to Cale88 Foods Corp., a company linked to her husband (Sen. Villanueva).</li>
+    <li>A continuing business interest in GenCorp, which held contracts with the Davao City government (Sen. Tulfo).</li>
+    <li>Presiding officer Chiz Escudero said his own calculation showed large gaps between declared and actual assets.</li>
+   </ul>
+  </div>
+  <div class="side" style="--c:var(--blue)">
+   <h3>What the Vice President said</h3>
+   <ul>
+    <li>She testified for about 11 hours on December 4 and denied wrongdoing.</li>
+    <li>Some bank accounts held money that belonged to family members, not to her.</li>
+    <li>Some properties were gifts from her parents.</li>
+    <li>The case was a politicized effort to keep her off the 2028 presidential ballot.</li>
+    <li>The lowered threshold let a smaller group of senators remove her, with several allies unable to vote.</li>
+   </ul>
+  </div>
+ </div>
+ <p class="small" style="margin-top:18px">Both columns are claims made in the trial, as summarized in the post. Neither has been tested in a criminal court.</p>
+</div></section>
+
+<section id="timeline"><div class="wrap cols">
+ <div><h2>How it got here</h2><p>The first attempt in 2025 ended when the Supreme Court found the complaint violated the one-year bar on repeat impeachments. A new complaint followed in 2026.</p></div>
+ <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section id="means"><div class="wrap">
+ <h2>An impeachment conviction is political, not criminal</h2>
+ <table class="stack">
+  <thead><tr><th>Question</th><th>Answer</th></tr></thead>
+  <tbody id="means-rows"></tbody>
+ </table>
+</div></section>
+
+<section id="open"><div class="wrap">
+ <h2>Fair questions people on all sides are asking</h2>
+ <dl class="q" id="qs"></dl>
+</div></section>
+
+<footer><div class="wrap">
+ <p>This page explains reported events and the arguments made; it takes no position on the Vice President's guilt or innocence. Sources for earlier stages: news coverage by the Philippine Daily Inquirer, GMA News, Philstar, SunStar, VERA Files and the South China Morning Post (May to October 2026). The December 17 vote count and senators' statements come from a social media post and were not independently confirmed.</p>
+</div></footer>
+
+<script>
+{
+const seats=document.getElementById('seats');
+const kinds=[...Array(15).fill('g'),...Array(4).fill('n'),'a',...Array(4).fill('x')];
+seats.innerHTML=kinds.map(k=>`<span class="seat ${k}"></span>`).join('');
+
+const tl=[
+ ['2025','First impeachment complaint is filed; the Supreme Court later voids it under the one-year rule and the Senate archives it.'],
+ ['May 2026','The House impeaches her again on four articles: unexplained wealth, confidential funds, alleged bribery, alleged threats.'],
+ ['Sept–Oct 2026','The court rules two-thirds counts only senators able to take part. Prosecutors drop three articles, keeping unexplained wealth.'],
+ ['Dec 4, 2026','She testifies for about 11 hours and denies the charge.'],
+ ['Dec 17, 2026','Reported verdict: 15 guilty, 4 not guilty, 1 abstention. Removal and lifetime disqualification.',1]
+];
+document.getElementById('tl').innerHTML=tl.map(([d,t,k])=>`<li${k?' class="key"':''}><strong>${d}</strong>${t}</li>`).join('');
+
+const means=[
+ ['Is she removed from office?','Yes, if the reported verdict stands. Removal takes effect on conviction.'],
+ ['Can she run in 2028?','No. The penalty includes permanent disqualification from public office.'],
+ ['Does she go to prison?','No, not from this. Impeachment cannot impose jail or fines. Any criminal case would have to be filed separately, for example with the Ombudsman and Sandiganbayan, where she would be presumed innocent.'],
+ ['Was she found guilty of a crime?','No. Senators judged whether she should stay in office. The legal standard and process differ from a criminal trial.'],
+ ['Who becomes Vice President?','The Constitution lets the President nominate a senator or representative, confirmed by a majority of both houses voting separately.'],
+ ['Can it be appealed?','There is no ordinary appeal from a Senate impeachment verdict. The Supreme Court reviews only grave abuse of discretion, and it had already dismissed her petition on the threshold.']
+];
+document.getElementById('means-rows').innerHTML=means.map(([q,a])=>`<tr><td><strong>${q}</strong></td><td>${a}</td></tr>`).join('');
+
+const qs=[
+ ['Was the lowered threshold fair?','It let 14 votes convict instead of 16. Supporters of the ruling say absent senators cannot block the Senate from acting; critics say the Constitution says "all the Members" for a reason. The final tally of 15 was above one bar and below the other.'],
+ ['Did the absence of her allies change the result?','Four senators, mostly allies, could not vote. Had all four voted not guilty under the 16-vote rule, the result would have been an acquittal.'],
+ ['Can the family-money and gift explanations be checked?','In principle, yes: through donor records, tax filings and bank documents. Whether those were weighed fully in a trial cut to one charge is something many will want to see in the written record.'],
+ ['Was this accountability or politics?','Both readings exist. SALN rules apply to every official, and gaps must be explained. At the same time, the case unfolded amid an open feud between the Duterte and Marcos camps, two years before a presidential race.'],
+ ['What happens next?','Watch for the Senate\'s written judgment, any new Supreme Court petition, whether criminal complaints are filed, and who is nominated as the new Vice President.']
+];
+document.getElementById('qs').innerHTML=qs.map(([q,a])=>`<dt>${q}</dt><dd>${a}</dd>`).join('');
+}
+</script>
+</body>
+</html>
