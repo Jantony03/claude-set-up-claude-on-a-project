@@ -46,25 +46,25 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </head>
 <body>
 <div class="bg"></div><div class="sun"></div><div class="flag"></div>
-<div class="brand">EXPLAINED · in 60 seconds</div>
+<div class="brand">EXPLAINED</div>
 <div class="prog"><i id="prog"></i></div>
 
 <!-- 1 hook -->
-<div class="scene" data-s="0" data-e="5">
+<div class="scene" data-s="0" data-e="7.89">
  <div class="pill" data-d=".1">Reported Dec 17</div>
  <h1 data-d=".3">The Senate voted to <span class="y">remove</span> VP Sara Duterte.</h1>
  <p data-d="1.4">Here's what that means, and what it <b class="y">doesn't</b>.</p>
 </div>
 
 <!-- 2 caution -->
-<div class="scene" data-s="5" data-e="9.5">
+<div class="scene" data-s="7.89" data-e="18.34">
  <div class="pill gold" data-d=".1">Before you share</div>
  <h2 data-d=".3">This verdict comes from a viral post.</h2>
  <p data-d="1.2">Earlier stages are in the news. The final vote was <b class="y">not yet confirmed</b> when this was made. Check Inquirer, GMA or Rappler.</p>
 </div>
 
 <!-- 3 charge -->
-<div class="scene" data-s="9.5" data-e="16">
+<div class="scene" data-s="18.34" data-e="32.13">
  <p data-d=".1">The only charge left:</p>
  <h2 data-d=".3">Unexplained wealth</h2>
  <div class="big" data-d=".9">₱817.87M</div>
@@ -73,7 +73,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 4 vote -->
-<div class="scene" data-s="16" data-e="23">
+<div class="scene" data-s="32.13" data-e="40.57">
  <h2 data-d=".1">The reported vote</h2>
  <div class="seats" id="seats"></div>
  <div class="legend" data-d="2.4">
@@ -83,7 +83,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 5 threshold -->
-<div class="scene" data-s="23" data-e="30">
+<div class="scene" data-s="40.57" data-e="53.08">
  <h2 data-d=".1">The catch: <span class="y">the threshold</span></h2>
  <p data-d=".6">Four senators, mostly her allies, were arrested or in hiding.</p>
  <div class="barrow" data-d="1.2">Court's rule: ⅔ of 20 who could vote = <span class="y">14</span>
@@ -94,7 +94,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 6 prosecution -->
-<div class="scene" data-s="30" data-e="36">
+<div class="scene" data-s="53.08" data-e="64.47">
  <div class="card" style="--c:#ce1126" data-d=".1">
   <h2 style="font-size:70px;margin-bottom:34px">The prosecution said</h2>
   <ul style="--c:#ce1126">
@@ -106,7 +106,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 7 defense -->
-<div class="scene" data-s="36" data-e="42">
+<div class="scene" data-s="64.47" data-e="74.58">
  <div class="card" style="--c:#2f6bff" data-d=".1">
   <h2 style="font-size:70px;margin-bottom:34px">She said</h2>
   <ul style="--c:#2f6bff">
@@ -119,7 +119,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 8 meaning -->
-<div class="scene" data-s="42" data-e="49">
+<div class="scene" data-s="74.58" data-e="85.66">
  <h2 data-d=".1">What a conviction does</h2>
  <div class="grid2">
   <div class="tile ok" data-d=".6">Removed from office</div>
@@ -130,7 +130,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <!-- 9 outro -->
-<div class="scene" data-s="49" data-e="56">
+<div class="scene" data-s="85.66" data-e="92.5">
  <h1 data-d=".1">Accountability, or politics?</h1>
  <p data-d=".9">People disagree. Both arguments are on the record.</p>
  <h2 data-d="1.8" class="y">Read the record. Decide for yourself.</h2>
@@ -138,7 +138,7 @@ li::before{content:"";position:absolute;left:0;top:20px;width:26px;height:26px;b
 </div>
 
 <script>
-const T=56;
+const T=92.5;
 const seats=document.getElementById('seats');
 seats.innerHTML=[...Array(15).fill('g'),...Array(4).fill('n'),'a',...Array(4).fill('x')].map((k,i)=>`<span class="seat ${k}" data-d="${(.5+i*.07).toFixed(2)}" data-pop></span>`).join('');
 const scenes=[...document.querySelectorAll('.scene')];
